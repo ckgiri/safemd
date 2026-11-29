@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.1.0
+
+No changes to how the library behaves; upgrading is safe.
+
+- README: a before-and-after screenshot of an attack-filled AI reply and safemd's output.
+- The project is open to contributors: contributing guide, code of conduct, security policy (bypasses are reported privately) and issue templates.
+
 ## 1.0.0
 
 First release: make AI-generated Markdown safe to render.

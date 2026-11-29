@@ -36,4 +36,4 @@ body:
     id: version
     attributes:
       label: safemd version
-      placeholder: e.g. 1.0.0
+      placeholder: e.g. 1.1.0
