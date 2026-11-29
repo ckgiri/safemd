@@ -1,0 +1,39 @@
+name: Safe Markdown was changed
+description: safemd changed or removed something that's safe.
+title: "Changed safe Markdown: "
+labels: ["false positive"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks! Unnecessary changes make answers harder to read, so they matter.
+        **Found Markdown that gets through unsafely instead?** Please report it privately: https://github.com/ckgiri/safemd/security/advisories/new
+  - type: textarea
+    id: input
+    attributes:
+      label: Input Markdown
+      render: markdown
+    validations:
+      required: true
+  - type: textarea
+    id: output
+    attributes:
+      label: What safemd returned
+      render: markdown
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why it's safe
+      placeholder: e.g. it's a link to our own docs, an image from our CDN, a code sample
+  - type: input
+    id: options
+    attributes:
+      label: Options used
+      placeholder: 'e.g. { allowImages: ["cdn.example.com"] }'
+  - type: input
+    id: version
+    attributes:
+      label: safemd version
+      placeholder: e.g. 1.0.0

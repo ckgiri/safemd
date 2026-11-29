@@ -10,6 +10,7 @@
   <a href="https://www.npmjs.com/package/safemd?activeTab=dependencies"><img src="https://img.shields.io/badge/dependencies-0-brightgreen" alt="zero dependencies"></a>
   <a href="https://www.npmjs.com/package/safemd"><img src="https://img.shields.io/npm/types/safemd" alt="TypeScript types included"></a>
   <a href="LICENSE"><img src="https://img.shields.io/npm/l/safemd" alt="MIT license"></a>
+  <a href="CONTRIBUTING.md"><img src="https://img.shields.io/badge/contributions-welcome-brightgreen" alt="contributions welcome"></a>
 </p>
 
 <p>
@@ -17,7 +18,8 @@
   <a href="#quick-start">Quick start</a> ·
   <a href="#what-it-handles">What it handles</a> ·
   <a href="#options">Options</a> ·
-  <a href="#use-it-with-your-renderer">Renderers</a>
+  <a href="#use-it-with-your-renderer">Renderers</a> ·
+  <a href="#contributing">Contributing</a>
 </p>
 
 </div>
@@ -177,6 +179,29 @@ for await (const chunk of stream) {
 - safemd makes Markdown safe to render. Keep your renderer's own HTML sanitizing (or `html: "strip"`, the default) as a second layer.
 - Blocking all external images is deliberate: an image request is the one leak that needs no click. Add the hosts you trust to `allowImages`.
 - Links still need a click, so they're kept by default. Use `allowLinks` to restrict them, and `suspiciousLinks: "remove"` for stricter apps.
+
+Found Markdown that gets through unsafely? That's a vulnerability: please report it privately, as described in [SECURITY.md](SECURITY.md).
+
+## Contributing
+
+**safemd is open source and contributions are welcome.** Good places to start:
+
+- **Recipes for more renderers and frameworks**: marked, markdown-it, Vue, Svelte, Streamlit, chat UI kits.
+- **Edge cases**: Markdown that safemd changes when it shouldn't, reported with the [issue templates](https://github.com/ckgiri/safemd/issues/new/choose).
+- **New checks and options**: share the idea in [Discussions](https://github.com/ckgiri/safemd/discussions) first.
+
+```bash
+git clone https://github.com/ckgiri/safemd.git
+cd safemd
+npm install
+npm test
+```
+
+[CONTRIBUTING.md](CONTRIBUTING.md) covers setup, the project layout, and the rules that keep safemd safe (fail closed, never touch code, stay linear). Everyone taking part follows the [Code of Conduct](CODE_OF_CONDUCT.md).
+
+## Changelog
+
+See [CHANGELOG.md](CHANGELOG.md).
 
 ## License
 

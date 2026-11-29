@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Report unsafe Markdown that gets through (a bypass)
+    url: https://github.com/ckgiri/safemd/security/advisories/new
+    about: Bypasses are vulnerabilities. Please report them privately, not in public issues.
+  - name: Questions and ideas
+    url: https://github.com/ckgiri/safemd/discussions
+    about: Ask how to use safemd, or share an idea before opening an issue.
