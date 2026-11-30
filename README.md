@@ -19,7 +19,8 @@
   <a href="#what-it-handles">What it handles</a> ·
   <a href="#options">Options</a> ·
   <a href="#use-it-with-your-renderer">Renderers</a> ·
-  <a href="#contributing">Contributing</a>
+  <a href="#contributing">Contributing</a> ·
+  <a href="#sponsors">Sponsors</a>
 </p>
 
 </div>
@@ -205,6 +206,21 @@ npm test
 ```
 
 [CONTRIBUTING.md](CONTRIBUTING.md) covers setup, the project layout, and the rules that keep safemd safe (fail closed, never touch code, stay linear). Everyone taking part follows the [Code of Conduct](CODE_OF_CONDUCT.md).
+
+## Sponsors
+
+**Free and open source, MIT-licensed.** If this project saves you or your team time, sponsoring is the best way to give back. It funds maintenance, security fixes and new features across all my open-source packages, so they stay reliable, independent and free for everyone.
+
+<p>
+  <a href="https://github.com/sponsors/ckgiri"><img src="https://img.shields.io/badge/Sponsor-ckgiri-ea4aaa?logo=githubsponsors&logoColor=white" alt="Sponsor ckgiri on GitHub"></a>
+</p>
+
+| Sponsor as | You get |
+|---|---|
+| **A company** | Your logo here, with a link to your site, and early answers on issues that affect you |
+| **An individual** | Your name here, and my thanks |
+
+Thank you to everyone who supports this work. Your logo or name could be the first one here: [become a sponsor](https://github.com/sponsors/ckgiri).
 
 ## Changelog
 
